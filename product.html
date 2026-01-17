@@ -1,0 +1,91 @@
+<!-- product.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product | KAVRA</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preload" as="image" href="assets/images/B-logo.png">
+  <link rel="preload" as="image" href="assets/images/W-logo.png">
+</head>
+<body>
+  <!-- HEADER (same as before) -->
+  <header> ... </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="product-detail">
+        <div class="product-images">
+          <div class="main-image-container">
+            <img id="mainImage" src="" alt="Product">
+          </div>
+          <div class="thumbnails" id="thumb-container">
+            <!-- Filled by JS -->
+          </div>
+        </div>
+
+        <div class="product-info">
+          <h1 id="product-name">Loading...</h1>
+          <div class="price-section">
+            <div id="discount" class="discount">Save 50%</div>
+            <div id="offer-price" class="offer-price">₹0</div>
+            <div id="mrp" class="mrp">MRP: ₹0</div>
+          </div>
+          <button class="btn buy-btn" id="buyBtn">Where to Buy</button>
+          <ul class="benefits-list" id="benefits">
+            <li>🌱 100% pure Himalayan resin</li>
+            <li>⚡ Boosts natural energy & stamina</li>
+            <!-- Keep static benefits -->
+          </ul>
+          <p class="product-desc" id="product-desc">Loading...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Full gallery, FAQ, Footer (same as before) -->
+
+  <div id="buyModal" class="modal"> ... </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+  <script>
+    // Get slug from URL
+    const urlParams = new URLSearchParams(window.location.search);
+    const slug = urlParams.get('slug') || 'product-10g';
+
+    axios.get(`data/products/${slug}.json`).then(res => {
+      const p = res.data;
+
+      document.title = p.name + " | KAVRA";
+      document.getElementById('product-name').textContent = p.name;
+      document.getElementById('product-desc').textContent = p.description;
+      document.getElementById('mainImage').src = p.mainImage;
+
+      // Price
+      const savePerc = Math.round((1 - p.offer / p.mrp) * 100);
+      document.getElementById('discount').textContent = `Save ${savePerc}%`;
+      document.getElementById('offer-price').textContent = `₹${p.offer.toLocaleString()}`;
+      document.getElementById('mrp').textContent = `MRP: ₹${p.mrp.toLocaleString()}`;
+
+      // Thumbnails
+      const thumbContainer = document.getElementById('thumb-container');
+      p.thumbnails.forEach(img => {
+        thumbContainer.innerHTML += `
+          <img src="${img}" alt="View" onclick="switchImage('${img}')">
+        `;
+      });
+
+      // Buy button
+      document.getElementById('buyBtn').onclick = () => {
+        window.open(p.buyLink, '_blank');
+      };
+    });
+
+    function switchImage(src) {
+      document.getElementById('mainImage').src = src;
+    }
+  </script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="10g Pure Himalayan Shilajit Resin by KAVRA — lab-tested, fulvic acid rich, natural energy booster." />
+  <title>10g Shilajit | KAVRA</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <!-- Preload logos -->
+  <link rel="preload" as="image" href="assets/images/B-logo.png">
+  <link rel="preload" as="image" href="assets/images/W-logo.png">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container nav-container">
+      <div class="logo">
+        <a href="index.html" aria-label="Go to KAVRA Home">
+          <img 
+            src="assets/images/B-logo.png" 
+            alt="KAVRA Logo"
+            class="theme-logo"
+            data-light="assets/images/B-logo.png"
+            data-dark="assets/images/W-logo.png"
+          >
+        </a>
+      </div>
+
+      <div class="hamburger">☰</div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="vision.html">Vision</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+        <!-- THEME TOGGLE - HEADER -->
+      <div 
+        class="theme-toggle" 
+        id="themeToggleHeader"
+        role="switch"
+        aria-checked="false"
+        tabindex="0"
+      >
+        <div class="theme-toggle-knob">
+          <svg class="theme-toggle-icon sun-icon" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4.5"/>
+            <path d="M12 4v2M12 18v2M4 12H2m18 0h2M7.5 7.5l-1.5-1.5M16.5 16.5l1.5 1.5M16.5 7.5l1.5-1.5M7.5 16.5l-1.5 1.5"/>
+          </svg>
+          <svg class="theme-toggle-icon moon-icon" viewBox="0 0 24 24">
+            <path d="M21.4 13.8a9 9 0 1 1-12.73-12.73 9 9 0 0 1 12.73 12.73z"/>
+          </svg>
+        </div>
+      </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- PRODUCT DETAIL -->
+  <section class="section">
+    <div class="container">
+      <div class="product-detail">
+        <!-- LEFT: Image Gallery -->
+        <div class="product-images">
+          <div class="main-image-container">
+            <img id="mainImage" src="assets/images/shilajit-2.jpg" alt="KAVRA 20g Shilajit Resin">
+          </div>
+          <div class="thumbnails">
+            <img src="assets/images/L8.jpg" alt="View 1" onclick="switchImage('assets/images/L8.jpg')">
+            <img src="assets/images/L2.jpg" alt="View 2" onclick="switchImage('assets/images/L2.jpg')">
+            <img src="assets/images/L3.jpg" alt="View 3" onclick="switchImage('assets/images/L3.jpg')">
+            <img src="assets/images/L4.jpg" alt="Packaging" onclick="switchImage('assets/images/L4.jpg')">
+            <img src="assets/images/L9.jpg" alt="Usage" onclick="switchImage('assets/images/L9.jpg')">
+            <img src="assets/images/L6.jpg" alt="Usage" onclick="switchImage('assets/images/L6.jpg')">
+            <img src="assets/images/L7.jpg" alt="Usage" onclick="switchImage('assets/images/L7.jpg')">
+            <!-- Add more thumbnails as needed -->
+          </div>
+        </div>
+
+        <!-- RIGHT: Product Info -->
+        <div class="product-info">
+          <h3>Kavra Pure Himalayan Shilajit Resin – 20g | 75%+ Fulvic Acid & 85+ Trace Minerals | Natural Energy & Stamina Booster for Men & Women | Authentic Ayurvedic Resin | Lab-Tested | Made in India</h3>
+          
+          <div class="price-section">
+            <div class="discount">Save 54%</div>
+            <div class="offer-price">₹649</div>
+            <div class="mrp">MRP: ₹1399</div>
+          </div>
+
+          <button class="btn buy-btn" id="buyBtn">Where to Buy</button>
+
+          <ul class="benefits-list">
+            <li><b>Sourced from the Himalayas, Crafted in India:</b> <br>Kavra Shilajit is hand-collected from high-altitude Himalayan rocks and purified using traditional Ayurvedic methods for unmatched quality and purity.</li>
+            <li><b>Rich in 85+ Minerals & 75%+ Fulvic Acid:</b> <br>Each batch contains natural fulvic acid and essential minerals that help improve nutrient absorption, energy levels, and overall vitality.</li>
+            <li><b>Boosts Energy, Strength & Stamina Naturally:</b> <br>Helps reduce fatigue, enhance endurance, and support muscle recovery ideal for both men and women looking to stay active and energized.</li>
+            <li><b>Supports Mind, Immunity & Daily Wellness:</b> <br>Known in Ayurveda for improving focus, immunity, and hormonal balance, Kavra Shilajit is a holistic way to maintain strength and mental clarity.</li>
+            <li><b>Lab-Tested, Safe & Premium Quality:</b> <br>Every jar is lab-tested in India for purity, heavy metals, and authenticity. Packed in a premium airtight glass jar to retain freshness and potency.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FULL-WIDTH GALLERY (2910x900) -->
+  <section class="section" style="padding: 30px 0;">
+    <div class="container">
+      <h2 class="section-title">In Detail</h2>
+      <div class="detail-gallery">
+        <img src="assets/images/D1.jpg" alt="Detail 1" loading="lazy">
+        <img src="assets/images/D2.jpg" alt="Detail 2" loading="lazy">
+        <img src="assets/images/D3.jpg" alt="Detail 3" loading="lazy">
+        <img src="assets/images/D4.jpg" alt="Detail 4" loading="lazy">
+        <img src="assets/images/D5.jpg" alt="Detail 5" loading="lazy">
+        <img src="assets/images/D6.jpg" alt="Detail 6" loading="lazy">
+        <img src="assets/images/D7.jpg" alt="Detail 7" loading="lazy">
+        <img src="assets/images/D8.jpg" alt="Detail 8" loading="lazy">
+        <img src="assets/images/D9.jpg" alt="Detail 9" loading="lazy">
+        <img src="assets/images/D10.jpg" alt="Detail 10" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <!-- Repeat 15 times -->
+        <details><summary>How to use Shilajit?</summary><p>Take a pea-sized amount (250–500mg) dissolved in warm water or milk every morning on an empty stomach.</p></details>
+        <details><summary>Is it lab tested?</summary><p>Yes. Every batch is tested for heavy metals, microbial contamination, and fulvic acid content.</p></details>
+        <details><summary>How long does 10g last?</summary><p>About 20–40 days, depending on daily dosage.</p></details>
+        <details><summary>Is it vegetarian?</summary><p>Yes, 100% plant-mineral origin. No animal products.</p></details>
+        <details><summary>Can women use it?</summary><p>Absolutely. Shilajit supports hormonal balance and energy in both men and women.</p></details>
+        <details><summary>When will I feel results?</summary><p>Many users report increased energy within 3–7 days of consistent use.</p></details>
+        <details><summary>Does it expire?</summary><p>Shelf life is 2 years when stored in a cool, dry place away from sunlight.</p></details>
+        <details><summary>Is it sticky?</summary><p>Yes, pure Shilajit resin is naturally sticky—that’s a sign of authenticity.</p></details>
+        <details><summary>Can I take it with medication?</summary><p>Consult your doctor if you’re on prescription drugs, especially for blood pressure or diabetes.</p></details>
+        <details><summary>Where is it sourced?</summary><p>From pristine cliffs in the Garhwal Himalayas, above 16,000 ft elevation.</p></details>
+        <details><summary>What does it taste like?</summary><p>Earthy, slightly bitter, and mineral-rich — similar to strong herbal tea.</p></details>
+        <details><summary>Is it safe for daily use?</summary><p>Yes, when taken as directed. Do not exceed 1g per day.</p></details>
+        <details><summary>Does it contain caffeine?</summary><p>No. Shilajit is caffeine-free and non-stimulant.</p></details>
+        <details><summary>Can athletes use it?</summary><p>Yes! It’s banned-substance free and supports endurance and recovery.</p></details>
+        <details><summary>How should I store it?</summary><p>Keep in the original glass jar, tightly closed, in a cool, dark place.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4 class="footer-title">DISCOVER KAVRA</h4>
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="vision.html">Vision</a>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Our Policy & Terms</h4>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms & Conditions</a>
+        </div>
+
+        <div class="footer-col footer-col--center">
+          <a href="index.html" class="footer-logo" aria-label="Go to KAVRA Home">
+            <img 
+              src="assets/images/B-logo.png" 
+              alt="KAVRA Logo"
+              class="theme-logo"
+              data-light="assets/images/B-logo.png"
+              data-dark="assets/images/W-logo.png"
+            >
+          </a>
+
+          <h4 class="footer-title">Get in Touch</h4>
+          <p class="footer-text">help.kavra@gmail.com</p>
+          <div class="social-links">
+            <a href="https://www.instagram.com/kavraglobal/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.23 1.664-4.781 4.919-4.92 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.28-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.28.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=61585331491789" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .733.593 1.325 1.325 1.325h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/>
+              </svg>
+            </a>
+          </div>
+
+          <!-- THEME TOGGLE - FOOTER -->
+          <div class="footer-theme-toggle">
+            <div 
+              class="theme-toggle" 
+              id="themeToggleFooter"
+              role="switch"
+              aria-checked="false"
+              tabindex="0"
+            >
+              <div class="theme-toggle-knob">
+                <svg class="theme-toggle-icon sun-icon" viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="4.5"/>
+                  <path d="M12 4v2M12 18v2M4 12H2m18 0h2M7.5 7.5l-1.5-1.5M16.5 16.5l1.5 1.5M16.5 7.5l1.5-1.5M7.5 16.5l-1.5 1.5"/>
+                </svg>
+                <svg class="theme-toggle-icon moon-icon" viewBox="0 0 24 24">
+                  <path d="M21.4 13.8a9 9 0 1 1-12.73-12.73 9 9 0 0 1 12.73 12.73z"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <p class="footer-copyright">&copy; 2025 KAVRA. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BUY MODAL -->
+  <div id="buyModal" class="modal">
+    <div class="modal-content">
+      <span onclick="closeModal()" style="float:right; cursor:pointer; font-size:24px;">&times;</span>
+      <h3>Where to Buy KAVRA Shilajit</h3>
+      <div class="stores">
+        <div class="thumbnails1">
+        <a href="https://www.amazon.in/Kavra-Pure-Himalayan-Shilajit-Resin/dp/B0G2LYM6N4" target="_blank" class="store-logo"><img src="assets/images/B1.jpg"></a>
+        <a href="https://www.etsy.com/in-en/listing/4429040244/kavra-pure-himalayan-shilajit-resin-10g" target="_blank" class="store-logo"><img src="assets/images/B2.jpg"></a>
+        <a href="https://www.flipkart.com/kavra-himalayan-shilajit-resin-10-g-ayurvedic-proprietary-made-india/p/itm6fababba5290b?pid=AYDHG4XSGHSWT8GK&lid=LSTAYDHG4XSGHSWT8GKUN6BWA&marketplace=FLIPKART&q=kavra+10g&store=search.flipkart.com&srno=s_1_10&otracker=search&otracker1=search&fm=Search&iid=d3f8a585-dae8-4f2c-a272-67facf4d4087.AYDHG4XSGHSWT8GK.SEARCH&ppt=sp&ppn=sp&ssid=7k2ev6xurk0000001766762330362&qH=9e13441c2c0f4b3f" target="_blank" class="store-logo"><img src="assets/images/B3.jpg"></a>
+        <a href="https://www.meesho.com/kavra-pure-himalayan-shilajit-resin-10g-75-fulvic-acid-85-trace-minerals-natural-energy-stamina-booster-for-men-women-authentic-ayurvedic-resin-lab-tested-made-in-india/p/awsbkx" target="_blank" class="store-logo"><img src="assets/images/B4.jpg"></a>
+      </div>
+      </div>
+      <p style="margin-top: 20px; color: var(--text-color);">Click a store to purchase authentic, lab-tested KAVRA Shilajit.</p>
+    </div>
+  </div>
+
+  <script>
+    // Switch main image
+    function switchImage(src) {
+      document.getElementById('mainImage').src = src;
+    }
+
+    // Open modal
+    document.getElementById('buyBtn').addEventListener('click', () => {
+      document.getElementById('buyModal').style.display = 'flex';
+    });
+
+    // Close modal
+    window.closeModal = function() {
+      document.getElementById('buyModal').style.display = 'none';
+    };
+  </script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
